@@ -18,7 +18,7 @@ class _WeatherScreenState extends State<WeatherScreen> {
   String description = "";
   String icon = "";
 
-  final String apiKey = "b042dfc83502b1fa0f942b8b10191a1c";
+  final String apiKey = "YOUR_API_KEY";
 
   Future<void> fetchWeather() async {
     final url = Uri.parse(
